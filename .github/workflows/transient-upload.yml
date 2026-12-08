@@ -7,21 +7,39 @@ permissions:
   contents: read
   statuses: write
 jobs:
-  inspect:
+  upload:
     runs-on: ubuntu-latest
     steps:
-      - name: Report upload script references
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Package website
+        run: cd site && zip -qr /tmp/book-sales-site.zip index.html styles.css app.js assets README.md
+      - name: Install browser automation
+        run: npm install --prefix /tmp/automation playwright-core
+      - name: Upload and report link
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ github.sha }}
           REPO: ${{ github.repository }}
         run: |
-          curl -fsSL https://transientfiles.com/ -o /tmp/transient.html
-          python3 - <<'PY'
-          import re, json
-          s=open('/tmp/transient.html').read()
-          refs=re.findall(r'<script[^>]+src=["\']([^"\']+)',s)
-          print('scripts:', refs)
-          open('/tmp/status.json','w').write(json.dumps({'state':'success','context':'transient-inspect','description':str(refs)[:140]}))
-          PY
-          curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' -d @/tmp/status.json "https://api.github.com/repos/$REPO/statuses/$SHA"
+          cat > /tmp/upload.cjs <<'JS'
+          const {chromium} = require('/tmp/automation/node_modules/playwright-core');
+          (async () => {
+            const browser = await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+            const page = await browser.newPage();
+            await page.goto('https://transientfiles.com/', {waitUntil:'networkidle',timeout:60000});
+            await page.locator('input[type=file]').first().setInputFiles('/tmp/book-sales-site.zip');
+            const radio = page.getByText('24h', {exact:true}).first();
+            if (await radio.count()) await radio.click();
+            await page.getByRole('button',{name:'Upload File',exact:true}).click();
+            await page.waitForTimeout(15000);
+            const result = await page.evaluate(() => ({text:document.body.innerText, inputs:[...document.querySelectorAll('input')].map(x=>x.value), links:[...document.querySelectorAll('a')].map(x=>x.href)}));
+            const found = JSON.stringify(result).match(/https:\/\/transientfiles\.com\/(?:e|d|f|file)\/[A-Za-z0-9_-]+/);
+            if (!found) { console.log('No share link detected',JSON.stringify(result).slice(-3000)); process.exitCode=1; }
+            else { require('fs').writeFileSync('/tmp/result.json',JSON.stringify({state:'success',context:'transient-upload',description:'Temporary website download link',target_url:found[0]})); }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/upload.cjs
+          curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' -d @/tmp/result.json "https://api.github.com/repos/$REPO/statuses/$SHA"
