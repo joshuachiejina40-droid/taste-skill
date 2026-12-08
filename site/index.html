@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Branding for the Invisible Expert by Jason</title>
+  <meta name="description" content="A field guide for subject matter experts to build a brand with positioning, proof and presence. No viral tactics needed. Includes a free 90 day companion platform." />
+  <meta property="og:title" content="Personal Branding for the Invisible Expert" />
+  <meta property="og:description" content="Build visibility for your extraordinary skills with a 90 day challenge program and daily reminders that make consistency effortless." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/book-cover.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Personal Branding for the Invisible Expert",
+    "author": { "@type": "Person", "name": "Jason" },
+    "description": "Strategies for subject matter experts to build a brand without viral social media tactics.",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav-pill" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Personal Branding for the Invisible Expert, home">
+        <span class="brand-mark" aria-hidden="true">I</span>
+        <span class="brand-text">Invisible Expert</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#book">The book</a></li>
+        <li><a href="#inside">Inside</a></li>
+        <li><a href="#platform">Free platform</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn-primary btn-nav" href="#buy">Get the book</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navOverlay" aria-label="Open menu">
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay" hidden>
+    <nav aria-label="Menu">
+      <a href="#book">The book</a>
+      <a href="#inside">Inside</a>
+      <a href="#platform">Free platform</a>
+      <a href="#buy">Get the book</a>
+      <a href="#newsletter">Join free</a>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- Hero: split layout. Book image at the top, newsletter directly below. -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1 id="hero-heading">Get seen for the work you are already great at.</h1>
+          <p class="hero-sub">A field guide for subject matter experts to build a brand with positioning, proof and presence. No viral tactics needed.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#buy">
+              <span>Get the book</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </a>
+            <a class="btn btn-ghost" href="#newsletter">
+              <span>Join free</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+          <p class="hero-note">8 chapters. 1 system. A free 90 day companion platform included.</p>
+        </div>
+        <figure class="hero-figure reveal">
+          <div class="bezel">
+            <div class="bezel-core book-frame" id="bookFrame">
+              <img src="assets/book-cover.jpg" alt="Book cover for Personal Branding for the Invisible Expert by Jason, blue gradient cover" width="900" height="1613" fetchpriority="high" />
+            </div>
+          </div>
+          <figcaption>Illustrative cover mockup. Personal Branding for the Invisible Expert by Jason.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Newsletter: bold and big, directly below the book image. -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="bezel newsletter-bezel reveal">
+          <div class="bezel-core newsletter-core">
+            <div class="newsletter-copy">
+              <h2 id="newsletter-heading">Stand out from the crowd.</h2>
+              <p>Join the free newsletter for career advice, opportunities and marketing tips that help extraordinary skills get seen.</p>
+              <ul class="newsletter-perks">
+                <li>Career advice you can use this week</li>
+                <li>Opportunities worth your time</li>
+                <li>Marketing tips to stand out from the crowd</li>
+              </ul>
+            </div>
+            <div class="newsletter-form-wrap">
+              <form id="newsletterForm" novalidate>
+                <div class="field">
+                  <label for="newsletterEmail">Email address</label>
+                  <input id="newsletterEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="newsletterHelp newsletterError" />
+                  <p class="field-help" id="newsletterHelp">Free newsletter. Signup will be available once connected.</p>
+                  <p class="field-error" id="newsletterError" role="alert" hidden></p>
+                </div>
+                <button class="btn btn-primary btn-block" id="newsletterSubmit" type="submit">
+                  <span>Join free</span>
+                  <span class="btn-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </button>
+              </form>
+              <div class="form-success" id="newsletterSuccess" hidden tabindex="-1">
+                <p class="success-title">You are in.</p>
+                <p>Check your inbox to confirm. Your first issue is on its way.</p>
+              </div>
+              <p class="form-status" id="newsletterStatus" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What the book is about. -->
+    <section class="section" id="book" aria-labelledby="book-heading">
+      <div class="container split">
+        <div class="split-copy reveal">
+          <h2 id="book-heading">What the book is about</h2>
+          <p>You know things that other people badly need to know. The only problem is that almost nobody knows you know them.</p>
+          <p>This guide is for the expert who has been quietly doing excellent work for years. The consultant, engineer, lawyer, analyst, teacher, founder or specialist whose reputation lives in a handful of minds and nowhere else.</p>
+          <p>Most branding advice tells you to post daily and feed the algorithm. For a subject matter expert, that advice is wrong. Your future clients and employers are not looking for entertainment. They are looking for someone they can trust with consequential decisions. Trust is built through evidence, not virality.</p>
+          <p>The book treats your brand as a system of positioning, proof and presence. Every chapter ends with something you can act on. A framework to fill in, a checklist to score yourself against, or a ritual to adopt.</p>
+          <a class="btn btn-ghost" href="#inside">
+            <span>See what is inside</span>
+            <span class="btn-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </span>
+          </a>
+        </div>
+        <div class="split-panel reveal">
+          <h3>What is inside</h3>
+          <ol class="chapters">
+            <li><span>The Invisible Expert</span><span>Why expertise alone never sells itself</span></li>
+            <li><span>The Authority Map</span><span>The core framework: positioning, proof, presence</span></li>
+            <li><span>Claim Your Ground</span><span>Positioning and the niche statement formula</span></li>
+            <li><span>Build Proof Assets</span><span>The Proof Portfolio and the 1-1-1 weekly ritual</span></li>
+            <li><span>Visibility Without the Algorithm</span><span>Channel playbook and the referral loop</span></li>
+            <li><span>Make It a System</span><span>The 90 day roadmap that keeps you going</span></li>
+            <li><span>The Self-Audit</span><span>A 12 question scorecard for your brand</span></li>
+            <li><span>Your Companion Platform</span><span>Log in, track progress, weekly challenges, monthly goals</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features bento. -->
+    <section class="section" id="inside" aria-labelledby="inside-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="inside-heading">One system. Three pillars. Zero viral tactics.</h2>
+          <p>Every strong expert brand stands on three pillars. Weak brands almost always have a broken pillar rather than a general shortage of effort.</p>
+        </div>
+        <div class="bento">
+          <article class="bento-cell bento-wide reveal">
+            <h3>Positioning</h3>
+            <p>Decide what you want to be known for, by whom, and for what decision. Sharp beats broad.</p>
+            <blockquote>
+              <p>I am the person [audience] comes to when they need [outcome] without [pain they dread].</p>
+              <cite>The niche statement formula</cite>
+            </blockquote>
+          </article>
+          <article class="bento-cell reveal">
+            <h3>Proof</h3>
+            <p>Artifacts that verify your claim without requiring a hire. Teardowns, case write-ups, talks, templates and frameworks.</p>
+          </article>
+          <article class="bento-cell reveal">
+            <h3>Presence</h3>
+            <p>Consistent, repeated appearance in the rooms where opportunities are decided. Not feeds. Rooms.</p>
+          </article>
+          <article class="bento-cell bento-image reveal">
+            <img src="assets/abstract-blue.jpg" alt="" width="1600" height="873" loading="lazy" />
+            <div class="bento-image-copy">
+              <h3>The 90 day system</h3>
+              <p>Twelve weeks of four hour weeks will outperform one heroic month every single time.</p>
+            </div>
+          </article>
+          <article class="bento-cell reveal">
+            <h3>The self-audit</h3>
+            <p>Twelve honest questions. Score yourself each quarter. Each no is simply the name of your next task.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free companion platform and 90 day challenge. -->
+    <section class="section" id="platform" aria-labelledby="platform-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="platform-heading">The free companion platform</h2>
+          <p>A completely free web interface that guides you to fast track building visibility for your extraordinary skills. Log in, record your progress and journey, take on weekly challenges and set monthly goals that keep you consistent long after motivation fades.</p>
+        </div>
+        <figure class="platform-figure reveal">
+          <div class="bezel">
+            <div class="bezel-core platform-art">
+              <img src="assets/abstract-blue.jpg" alt="" width="1600" height="873" loading="lazy" />
+              <div class="platform-art-copy"><span>YOUR NEXT 90 DAYS</span><strong>Make your expertise<br>impossible to overlook.</strong><p>One step at a time. One week at a time.</p></div>
+            </div>
+          </div>
+          <figcaption>Build a repeatable practice with the free companion platform.</figcaption>
+        </figure>
+
+        <div class="platform-grid">
+          <div class="roadmap reveal">
+            <h3>The 90 day challenge program</h3>
+            <p>Designed for four to five hours a week. Private work comes before public exposure, so your first public steps are confident ones.</p>
+            <ol class="months">
+              <li>
+                <h4>Month 1. Foundations. Decide and draft.</h4>
+                <p>Write your niche statement. List your twenty referral candidates. Choose five proof assets and outline two of them.</p>
+              </li>
+              <li>
+                <h4>Month 2. Production. Make it real.</h4>
+                <p>Finish and publish your first proof asset. Pitch two borrowed rooms. Keep the 1-1-1 ritual alive every week.</p>
+              </li>
+              <li>
+                <h4>Month 3. Visibility. Show up and measure.</h4>
+                <p>Deliver your first talk or guest session. Complete the self-audit. Set the next quarter goals based on what drew responses.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="tracker reveal">
+            <div class="tracker-head">
+              <h3>Try the daily rhythm</h3>
+              <p>Tap a day to log it in this browser. This is a sample tracker, separate from the companion platform.</p>
+            </div>
+            <div class="tracker-meta">
+              <p><span id="trackerCount">0</span> of 90 days logged</p>
+              <p id="trackerPercent">0%</p>
+            </div>
+            <div class="tracker-bar" role="progressbar" aria-label="90 day progress" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" id="trackerBar">
+              <span id="trackerFill"></span>
+            </div>
+            <div class="tracker-grid" id="trackerGrid" role="group" aria-label="90 day tracker. Activate a day to mark it complete."></div>
+            <div class="reminder-card">
+              <h4>Daily reminder to post</h4>
+              <p>A daily nudge to post can help you show up consistently. One small post. One real room. Progress, one step at a time.</p>
+            </div>
+            <a class="btn btn-primary btn-block" href="https://perchance.org/mes1effg5vw" target="_blank" rel="noopener noreferrer">
+              <span>Open the free platform</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </a>
+            <p class="tracker-note">Free to use. Register your starting point and set your first monthly goal before motivation fades.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who it is for, with composite cases from the book. -->
+    <section class="section" id="who" aria-labelledby="who-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="who-heading">For the expert nobody can find</h2>
+          <p>Depth is scarce. Attention is abundant and cheap. Judgment is rare and expensive. You do not need to compete for attention with everyone on the internet. You need to compete for credibility within the few hundred people who can hire you, refer you or elevate you.</p>
+        </div>
+        <div class="cases">
+          <article class="case-card reveal">
+            <h3>The engineer everyone quietly relied on</h3>
+            <p>A senior data engineer spent nine years as the person other teams escalated to when pipelines broke, and remained unknown outside her company. Her fix took one quarter. Four short teardown posts, one local meetup talk and three one-sentence referrals from former managers.</p>
+            <blockquote>
+              <p>An invisible expert and an unproven amateur look identical on a search results page.</p>
+              <cite>Composite example from the book</cite>
+            </blockquote>
+          </article>
+          <article class="case-card reveal">
+            <h3>The lawyer who owned one word</h3>
+            <p>A mid-career tax lawyer claimed one narrow word. Restructuring for family-owned companies during generational succession. A twice-yearly seminar for accountants, a plain-language newsletter with under two hundred subscribers and a seat on the regional education committee.</p>
+            <blockquote>
+              <p>She never reached the masses. She reached the people whose recommendations decide complex tax work.</p>
+              <cite>Composite example from the book</cite>
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buy: two columns. Left Gumroad, right Nestuge. -->
+    <section class="section" id="buy" aria-labelledby="buy-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="buy-heading">Get the book</h2>
+          <p>Choose the store that suits you. Both options include the same PDF book. The companion platform is free.</p>
+        </div>
+        <div class="buy-grid">
+          <article class="buy-card reveal" aria-labelledby="gumroad-title">
+            <div class="buy-top">
+              <h3 id="gumroad-title">Gumroad</h3>
+              <p class="buy-price"><span class="buy-amount">$25</span><span class="buy-note">One-time payment</span></p>
+            </div>
+            <ul class="buy-list">
+              <li>Personal Branding for the Invisible Expert, PDF</li>
+              <li>Free companion platform access</li>
+              <li>90 day challenge program with daily reminders</li>
+              <li>Frameworks, checklists and the 12 question self-audit</li>
+            </ul>
+            <a class="btn btn-primary btn-block buy-btn" href="#" data-checkout="gumroad" aria-label="Buy on Gumroad for 25 dollars">
+              <span>Buy on Gumroad</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </a>
+          </article>
+
+          <article class="buy-card reveal" aria-labelledby="nestuge-title">
+            <div class="buy-top">
+              <h3 id="nestuge-title">Nestuge</h3>
+              <p class="buy-price"><span class="buy-amount">&#8358;30,000</span><span class="buy-note">One-time payment</span></p>
+            </div>
+            <ul class="buy-list">
+              <li>Personal Branding for the Invisible Expert, PDF</li>
+              <li>Free companion platform access</li>
+              <li>90 day challenge program with daily reminders</li>
+              <li>Frameworks, checklists and the 12 question self-audit</li>
+            </ul>
+            <a class="btn btn-primary btn-block buy-btn" href="#" data-checkout="nestuge" aria-label="Buy on Nestuge for 30000 naira">
+              <span>Buy on Nestuge</span>
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </span>
+            </a>
+          </article>
+        </div>
+        <p class="buy-foot reveal">Paying in dollars? Choose Gumroad. Paying in naira? Choose Nestuge. Both include the free platform.</p>
+      </div>
+    </section>
+
+    <!-- FAQ. -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <h2 id="faq-heading">Questions, answered</h2>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <h3><button class="faq-btn" type="button" aria-expanded="false">Is the companion platform really free?</button></h3>
+            <div class="faq-panel" hidden>
+              <p>Yes. The web platform is completely free. You can log in, track your progress chapter by chapter, take on weekly challenges and set monthly goals. The book is the paid part. The platform is the free system that keeps you consistent.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" type="button" aria-expanded="false">Do I need to post every day?</button></h3>
+            <div class="faq-panel" hidden>
+              <p>No. The book is built for experts who do not want viral tactics. The 1-1-1 weekly ritual is one insight, one conversation and one artifact step per week. The daily reminder helps you stay present in small, sustainable ways.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" type="button" aria-expanded="false">Who is this book for?</button></h3>
+            <div class="faq-panel" hidden>
+              <p>Subject matter experts who do excellent work but remain hard to find. Consultants, engineers, lawyers, analysts, teachers, founders and specialists who want clients, employers and collaborators to find them through evidence, not entertainment.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" type="button" aria-expanded="false">What do I get when I buy?</button></h3>
+            <div class="faq-panel" hidden>
+              <p>The book as a PDF with 8 chapters and 1 system, plus access to the free companion platform. That includes the 90 day challenge program, weekly challenges, monthly goals, a journey log and daily reminders to post.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" type="button" aria-expanded="false">Gumroad or Nestuge. Which should I choose?</button></h3>
+            <div class="faq-panel" hidden>
+              <p>Choose Gumroad if you pay in dollars at $25. Choose Nestuge if you pay in naira at &#8358;30,000. Both give you the same book and the same free platform.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-title">Personal Branding for the Invisible Expert</p>
+        <p class="footer-sub">A field guide for subject matter experts. By Jason. First edition.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#book">The book</a></li>
+          <li><a href="#inside">Inside</a></li>
+          <li><a href="#platform">Free platform</a></li>
+          <li><a href="#buy">Get the book</a></li>
+          <li><a href="#newsletter">Join free</a></li>
+        </ul>
+      </nav>
+      <p class="footer-small">Expertise compounds quietly. Make it legible, and it compounds out loud.</p>
+    </div>
+    <div class="container footer-base">
+      <p>&copy; <span id="year">2026</span> Jason. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card bezel">
+      <div class="bezel-core modal-core">
+        <h2 id="modalTitle">Almost there</h2>
+        <p id="modalText">Checkout links are not connected yet. Add your Gumroad and Nestuge product links in app.js under CHECKOUT_LINKS, then this button will open your store.</p>
+        <button class="btn btn-primary btn-block" type="button" data-close>
+          <span>Got it</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
