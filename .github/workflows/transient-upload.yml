@@ -5,11 +5,23 @@ on:
     paths: [.github/workflows/transient-upload.yml]
 permissions:
   contents: read
+  statuses: write
 jobs:
   inspect:
     runs-on: ubuntu-latest
     steps:
-      - name: Inspect upload form
+      - name: Report upload script references
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
         run: |
           curl -fsSL https://transientfiles.com/ -o /tmp/transient.html
-          grep -Ei '(<form|<script|upload|action=)' /tmp/transient.html | head -100
+          python3 - <<'PY'
+          import re, json
+          s=open('/tmp/transient.html').read()
+          refs=re.findall(r'<script[^>]+src=["\']([^"\']+)',s)
+          print('scripts:', refs)
+          open('/tmp/status.json','w').write(json.dumps({'state':'success','context':'transient-inspect','description':str(refs)[:140]}))
+          PY
+          curl -fsS -X POST -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' -d @/tmp/status.json "https://api.github.com/repos/$REPO/statuses/$SHA"
